@@ -25,24 +25,24 @@
   },
   "gemini-3.1-pro-preview": {
     "ok": 0,
-    "nok": 69,
+    "nok": 70,
     "last_ok": null,
     "last_nok": "2026-12-16"
   },
   "gemini-3.7-flash": {
     "ok": 19,
-    "nok": 50,
+    "nok": 51,
     "last_ok": "2026-10-04",
     "last_nok": "2026-12-16"
   },
   "gemini-3.5-flash": {
     "ok": 10,
-    "nok": 40,
+    "nok": 41,
     "last_ok": "2026-12-04",
     "last_nok": "2026-12-16"
   },
   "gemini-3.5-flash-lite": {
-    "ok": 31,
+    "ok": 32,
     "nok": 9,
     "last_ok": "2026-12-16",
     "last_nok": "2026-11-24"
