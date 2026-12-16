@@ -25,26 +25,26 @@
   },
   "gemini-3.1-pro-preview": {
     "ok": 0,
-    "nok": 68,
+    "nok": 69,
     "last_ok": null,
-    "last_nok": "2026-12-10"
+    "last_nok": "2026-12-16"
   },
   "gemini-3.7-flash": {
     "ok": 19,
-    "nok": 49,
+    "nok": 50,
     "last_ok": "2026-10-04",
-    "last_nok": "2026-12-10"
+    "last_nok": "2026-12-16"
   },
   "gemini-3.5-flash": {
     "ok": 10,
-    "nok": 39,
+    "nok": 40,
     "last_ok": "2026-12-04",
-    "last_nok": "2026-12-10"
+    "last_nok": "2026-12-16"
   },
   "gemini-3.5-flash-lite": {
-    "ok": 30,
+    "ok": 31,
     "nok": 9,
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-16",
     "last_nok": "2026-11-24"
   }
 }
